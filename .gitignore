@@ -1,0 +1,10 @@
+# Binaires compiles
+/bin/
+
+# Resultats de bench (a garder hors git ou versionner au cas par cas)
+/results/*.txt
+/results/raw/
+
+# Divers
+*.s
+*.o
